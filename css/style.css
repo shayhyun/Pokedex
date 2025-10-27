@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Lato', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #d4d3dd, #efefbb);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  letter-spacing: 5px;
+  font-family: 'Lato', sans-serif;
+  font-size: 3rem;
+  color: #333;
+}
+
+.pokeConteiner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.pokemon {
+  background-color: #89bda0;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(100, 100, 100, 0.5);
+  margin: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.imgConteiner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+}
+
+.imgConteiner img {
+    max-width: 50%;
+   
+}
+
+.info {
+    margin-top: 20px;
+}
+.number {
+    background-color:rgba(0, 0, 0, 0.2) ;
+    padding: 2px 15px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+}
+
+.name {
+
+    margin: 15px 0 7px;
+    letter-spacing: 1.5;
+}
